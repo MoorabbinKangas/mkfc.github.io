@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MKFC Game Day A-Frame — 600 × 900 mm</title>
+<!--
+  Officeworks Outdoor Metal A-Frame artwork.
+  Spec: document 600 × 900 mm, safe area 560 × 860 mm (20 mm inset), PDF, 300 dpi, CMYK, max 250 MB.
+  Backgrounds run to the document edge; all text and the QR code stay inside the 20 mm safe area.
+  Build the PDF with headless Edge/Chrome "print to PDF" (see README note in the commit / chat).
+-->
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=block" rel="stylesheet">
+<style>
+  :root {
+    --blue: #013087;
+    --mid: #1F4DA8;
+    --light: #C8D6F0;
+    --safe: 20mm;
+  }
+
+  @page { size: 600mm 900mm; margin: 0; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 600mm;
+    height: 900mm;
+    font-family: "Oswald", "Arial Narrow", sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sign {
+    position: relative;
+    width: 600mm;
+    height: 900mm;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  /* ---------- Top: wordmark on royal blue ---------- */
+  .top {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 320mm;
+    background: linear-gradient(160deg, var(--blue) 0%, var(--blue) 60%, var(--mid) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--safe);
+  }
+
+  .wordmark { width: 470mm; height: auto; }
+
+  /* thin light-blue rule under the band */
+  .rule {
+    position: absolute;
+    top: 320mm; left: 0; right: 0;
+    height: 6mm;
+    background: var(--light);
+  }
+
+  /* ---------- Middle: HOME GAME TODAY + times ---------- */
+  .mid {
+    position: absolute;
+    top: 326mm; left: 0; right: 0;
+    height: 334mm;
+    padding: 18mm var(--safe) 0;
+    text-align: center;
+    color: var(--blue);
+  }
+
+  .headline {
+    font-weight: 700;
+    font-size: 112mm;
+    line-height: 1;
+    white-space: nowrap;
+    text-transform: uppercase;
+  }
+
+  .today {
+    display: inline-block;
+    margin-top: 2mm;
+    font-weight: 700;
+    font-size: 66mm;
+    line-height: 1;
+    letter-spacing: 6mm;
+    text-transform: uppercase;
+    color: var(--mid);
+    font-style: italic;
+    transform: skewX(-12deg);
+  }
+
+  .times {
+    margin-top: 16mm;
+    display: flex;
+    gap: 12mm;
+    justify-content: center;
+  }
+
+  .time {
+    width: 254mm;
+    padding: 9mm 0 10mm;
+    background: var(--light);
+    border-top: 4mm solid var(--blue);
+  }
+
+  .time .team {
+    font-weight: 500;
+    font-size: 24mm;
+    letter-spacing: 3mm;
+    text-transform: uppercase;
+    line-height: 1;
+  }
+
+  .time .when {
+    margin-top: 4mm;
+    font-weight: 700;
+    font-size: 54mm;
+    line-height: 1;
+  }
+
+  /* ---------- Bottom: welcome + QR ---------- */
+  .bottom {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 240mm;
+    background: linear-gradient(200deg, var(--mid) 0%, var(--blue) 45%, var(--blue) 100%);
+    padding: 22mm var(--safe) var(--safe) calc(var(--safe) + 8mm);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+  }
+
+  .welcome .big {
+    font-weight: 700;
+    font-size: 64mm;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .welcome .sub {
+    margin-top: 5mm;
+    font-weight: 500;
+    font-size: 24mm;
+    line-height: 1.15;
+    color: var(--light);
+  }
+
+  .welcome .web {
+    margin-top: 12mm;
+    font-weight: 700;
+    font-size: 26mm;
+    letter-spacing: 0.5mm;
+  }
+
+  .welcome .social {
+    margin-top: 2mm;
+    font-weight: 500;
+    font-size: 17mm;
+    color: var(--light);
+  }
+
+  .qr {
+    width: 170mm;
+    flex: none;
+    background: #fff;
+    padding: 10mm 10mm 6mm;
+    text-align: center;
+    color: var(--blue);
+  }
+
+  .qr img { display: block; width: 150mm; height: 150mm; }
+
+  .qr span {
+    display: block;
+    margin-top: 4mm;
+    font-weight: 700;
+    font-size: 13mm;
+    letter-spacing: 1.5mm;
+    text-transform: uppercase;
+  }
+
+  /* screen preview: scale the 600 × 900 mm sign to fit the window */
+  @media screen {
+    body { background: #777; height: auto; width: auto; padding: 16px; }
+    .sign { transform-origin: top left; zoom: 0.35; margin: 0 auto; box-shadow: 0 0 20px rgba(0,0,0,.4); }
+  }
+</style>
+</head>
+<body>
+  <div class="sign">
+
+    <div class="top">
+      <!-- Wordmark: MOORABBIN over italic outlined KANGAS, white → light-blue gradient lower half -->
+      <svg class="wordmark" viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Moorabbin Kangas">
+        <!-- No transparency (PDF/RIP-safe): lower half is a clipped gradient-filled copy,
+             upper half is outline only so the royal blue shows through. -->
+        <defs>
+          <linearGradient id="kangasFill" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="0" y2="186">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#C8D6F0"/>
+          </linearGradient>
+          <clipPath id="lowerHalf"><rect x="-50" y="140" width="520" height="80"/></clipPath>
+        </defs>
+        <text x="210" y="70" text-anchor="middle" font-family="Oswald, 'Arial Narrow', sans-serif"
+              font-weight="700" font-size="68" fill="#ffffff"
+              textLength="380" lengthAdjust="spacingAndGlyphs">MOORABBIN</text>
+        <g transform="translate(210 0) skewX(-12) translate(-210 0)">
+          <text clip-path="url(#lowerHalf)" x="236" y="186" text-anchor="middle"
+                font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="700" font-size="120"
+                fill="url(#kangasFill)"
+                textLength="380" lengthAdjust="spacingAndGlyphs">KANGAS</text>
+          <text x="236" y="186" text-anchor="middle"
+                font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="700" font-size="120"
+                fill="none" stroke="#ffffff" stroke-width="3.5"
+                textLength="380" lengthAdjust="spacingAndGlyphs">KANGAS</text>
+        </g>
+      </svg>
+    </div>
+    <div class="rule"></div>
+
+    <div class="mid">
+      <div class="headline">Home Game</div>
+      <div class="today">Today</div>
+
+      <div class="times">
+        <div class="time">
+          <div class="team">Reserves</div>
+          <div class="when">12:00 PM</div>
+        </div>
+        <div class="time">
+          <div class="team">Seniors</div>
+          <div class="when">2:00 PM</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <div class="welcome">
+        <div class="big">All Welcome</div>
+        <div class="sub">Come down and<br>support the Kangas!</div>
+        <div class="web">mkfc.org.au</div>
+        <div class="social">@moorabbinkangas</div>
+      </div>
+      <div class="qr">
+        <img src="mkfc-website-qr.svg" alt="QR code to www.mkfc.org.au">
+        <span>Scan for fixtures</span>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

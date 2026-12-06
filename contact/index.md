@@ -8,8 +8,8 @@ description: "Contact the Moorabbin Kangaroos FC — committee members, ground l
 
 ## Committee Members
 
-- **President**: Simon Griffiths - 0408 585 576 - ssgriffiths3@hotmail.com
-- **President**: Peter Cooney - 0419 337 875 - peter@cooney.id
+- **Co-President**: Simon Griffiths - 0408 585 576 - ssgriffiths3@hotmail.com
+- **Co-President**: Peter Cooney - 0419 337 875 - peter@cooney.id
 - **Secretary**: Margaret Torpy - 0407 442 436 - margarettorpy@bigpond.com
 - **Assistant Secretary**: Lisa Griffiths - 0433 658 443 - lisa.griffths65@icloud.com
 - **Treasurer**: Noel Stewart - 0404 481 078 - noeljstewart@bigpond.com
