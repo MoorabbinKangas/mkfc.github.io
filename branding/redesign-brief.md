@@ -1,4 +1,5 @@
 ---
+sitemap: false
 layout: default
 title: Logo redesign brief
 permalink: /branding/redesign-brief/

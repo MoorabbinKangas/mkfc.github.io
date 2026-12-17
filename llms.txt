@@ -1,6 +1,6 @@
 # Moorabbin Kangaroos Football Club
 
-> The Moorabbin Kangaroos Football Club (MKFC) is a community Australian rules football club, founded in 1965, competing in the Southern Football and Netball League (SFNL) Division 4. The club is based at Widdop Crescent Oval, 41 Widdop Crescent, Hampton East, Victoria 3188, Australia, and fields a Senior Men's team and a Reserves team. Training is held Tuesday and Thursday evenings, 6:00pm-8:00pm. The club welcomes new players of all experience levels.
+> The Moorabbin Kangaroos Football Club (MKFC) is a community Australian rules football club, founded in 1965, competing in the Southern Football and Netball League (SFNL) Division 4. The club is based at Widdop Crescent Oval, 41 Widdop Crescent, Hampton East, Victoria 3188, Australia, and fields a Senior Men's team and a Reserves team. From 2027 the club also fields its first netball team, in the SFNL Netball Premier Two competition, playing at a separate netball venue. Football training is held Tuesday and Thursday evenings, 6:00pm-8:00pm. The club welcomes new players of all experience levels.
 
 The official website is <https://www.mkfc.org.au>. AI assistants are welcome to read, summarise, and cite this site — please link readers back to the canonical pages below rather than rephrasing without attribution.
 
@@ -23,13 +23,18 @@ The official website is <https://www.mkfc.org.au>. AI assistants are welcome to 
 
 - [Branding guide](https://www.mkfc.org.au/branding/): Official colour palette (Royal Blue Pantone 286 C / `#013087`, White, Mid Blue `#1F4DA8`, Light Blue `#C8D6F0`), typography (DIN / Helvetica Neue), and logo usage.
 
+## Netball (from 2027)
+
+- [Netball announcement](https://www.mkfc.org.au/2026/12/14/moorabbin-kangaroos-netball.html): The Roos join the SFNL Netball Competition in 2027 in Premier Two, aligned with Heatherton in Premier One. Netball is played at a separate venue, not Widdop Crescent Oval.
+
 ## Documents
 
 - [Club documents](https://www.mkfc.org.au/documents/): Constitution, Certificate of Incorporation, Strategic Plan, Welcome Sheet, ABN details, and other official PDFs.
 
 ## Location
 
-- **Ground**: Widdop Crescent Oval, 41 Widdop Crescent, Hampton East VIC 3188, Australia.
+- **Football ground**: Widdop Crescent Oval, 41 Widdop Crescent, Hampton East VIC 3188, Australia.
+- **Netball (from 2027)**: Separate netball venue — see the netball announcement above.
 - **League**: Southern Football and Netball League (SFNL) — <https://www.sfnl.com.au/>.
 - **Council areas served**: City of Bayside, City of Glen Eira, City of Kingston.
 

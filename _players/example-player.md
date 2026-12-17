@@ -1,4 +1,5 @@
 ---
+sitemap: false
 name: Example Player
 number: 1
 position: Midfielder

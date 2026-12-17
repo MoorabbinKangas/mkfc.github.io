@@ -83,6 +83,15 @@ defaults:
       type: players
     values:
       layout: player
+  # Keep print/working HTML files out of sitemap.xml (jekyll-sitemap)
+  - scope:
+      path: "assets/signage"
+    values:
+      sitemap: false
+  - scope:
+      path: "doc/sponsor-certificate-2026.html"
+    values:
+      sitemap: false
 
 # Exclude from processing.
 exclude:

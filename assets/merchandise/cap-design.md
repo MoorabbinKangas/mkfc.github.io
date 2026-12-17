@@ -1,4 +1,5 @@
 ---
+sitemap: false
 layout: default
 title: Cap design notes
 permalink: /branding/cap-design/

@@ -1,4 +1,5 @@
 ---
+sitemap: false
 name: Example Reserve
 number: 2
 position: Forward

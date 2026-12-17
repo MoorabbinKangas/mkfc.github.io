@@ -1,4 +1,5 @@
 ---
+sitemap: false
 layout: default
 title: Cap Merchandise Spec
 description: "Procurement and design spec for MKFC branded baseball caps."
